@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.github.com; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta name="theme-color" content="#ffffff">
+<title>每周机会 · 私人市场研究台</title>
+<link rel="icon" href="./icon.svg">
+<link rel="stylesheet" href="./local.css">
+<link rel="stylesheet" href="./reader.css">
+<script type="module" src="./reader.js"></script>
+</head>
+<body>
+<section id="gate">
+  <div class="panel gate-box">
+    <div class="brand"><img src="./icon.svg" width="46" height="46" alt=""><div>每周机会<small>WEEKLY SIGNALS</small></div></div>
+    <h1>私人市场研究台</h1>
+    <p id="message" role="status">正在读取浏览器授权…</p>
+    <noscript>请启用 JavaScript 后再打开工作台。</noscript>
+    <a class="btn primary" id="enter" href="https://github.com/lenocheng00-art/weekly-signals/releases/tag/dashboard" hidden>前往私有看板解锁 ↗</a>
+    <button class="btn" id="retry" hidden>重新连接</button>
+    <small>只读访问 · 数据在此浏览器解密</small>
+  </div>
+</section>
+<div id="desk" hidden>
+  <aside class="sidebar">
+    <div class="brand"><img src="./icon.svg" width="44" height="44" alt=""><div>每周机会<small>WEEKLY SIGNALS</small></div>
+      <button class="btn small mobile" data-refresh>刷新</button></div>
+    <div class="workspace">PRIVATE WORKSPACE</div>
+    <nav aria-label="主导航"></nav>
+    <div class="sidebar-note"><span class="dot"></span>私人只读工作台<p>电脑在线时约 5 分钟同步<br>所有时间均为北京时间</p></div>
+    <div class="sidebar-foot"><b>WEEKLY SIGNALS</b><span>研究 · 质疑 · 复盘</span><small>READ ONLY</small></div>
+  </aside>
+  <main>
+    <header class="topbar"><span id="breadcrumb"></span><div><span id="stamp" aria-live="polite"></span><button class="btn small desktop" data-refresh>↻ 刷新快照</button><button class="btn small" id="lock">锁定</button></div></header>
+    <div id="content"></div>
+    <footer class="main-foot">每一个判断，都留下证据。<span>市场报价 ≠ 真实胜率 · 只读快照</span></footer>
+  </main>
+</div>
+<dialog id="detail" aria-labelledby="detail-title"></dialog>
+</body></html>
